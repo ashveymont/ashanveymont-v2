@@ -74,11 +74,10 @@ const personSchema = {
     "Chess",
   ],
   sameAs: [
-    "https://www.linkedin.com/in/ashanveymont",
+    "https://www.linkedin.com/in/ashanveymont/",
     "https://www.chess.com/member/ashanveymont",
-    "https://ratings.fide.com/profile/17600940",
-    "https://twitter.com/ashanveymont",
-    "https://www.instagram.com/ashanveymont",
+    "https://worldchess.com/profile/631587",
+    "https://www.instagram.com/ash.veymont/",
     "https://www.crunchbase.com/person/ashan-veymont",
   ],
   founder: [
